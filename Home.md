@@ -12,7 +12,7 @@ Simply run the script with administrator privilege and watch the rules get creat
 1. Remove rules created that are more than a day old
 
 ## Example Script output 
-
+![Script Operation](https://github.com/dm3942/Fail2Ban-For-Windows/blob/main/RunFail2Ban-For-Windows.png?raw=true)
 
 ## Example of Firewall Rules Created
-[Rules Created](https://github.com/dm3942/Fail2Ban-For-Windows/blob/main/RulesCreated.png?raw=true)
+![Rules Created](https://github.com/dm3942/Fail2Ban-For-Windows/blob/main/RulesCreated.png?raw=true)
